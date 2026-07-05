@@ -1,0 +1,61 @@
+﻿.env
+.venv/
+.venv.broken-*/
+data/*.db
+data/*.db.*
+data/settings.json
+logs/
+__pycache__/
+*.pyc
+.pytest_cache/
+dist/
+build/
+*.spec
+release/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Virtual environments
+.venv/
+.venv.*/
+.venv.broken-*/
+venv/
+env/
+
+# Secrets
+.env
+*.env
+
+# Local database / runtime data
+*.db
+*.sqlite
+*.sqlite3
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+!data/.gitkeep
+
+# Logs
+logs/
+*.log
+
+# Build outputs
+build/
+dist/
+*.exe
+*.zip
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Git backup folders
+.git_backup_*/
+.git_backup*/

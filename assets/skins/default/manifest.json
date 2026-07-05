@@ -1,0 +1,17 @@
+﻿{
+  "skin_id": "default",
+  "name": "默认乱码兽",
+  "version": "1.0.0",
+  "author": "DesktopPetAI",
+  "type": "emoji",
+  "states": {
+    "idle": "👾",
+    "happy": "😈",
+    "angry": "💢",
+    "sleep": "💤",
+    "cold": "🧊",
+    "crazy": "🌀",
+    "fading": "🌫️",
+    "reborn": "✨"
+  }
+}
